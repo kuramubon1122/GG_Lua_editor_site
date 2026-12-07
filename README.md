@@ -1,6 +1,7 @@
 # GG Lua Studio
 
-**公式サイト / Web IDE:** https://studio.www-co-jp.com/
+- **Web IDE:** https://studio.www-co-jp.com/
+- **紹介サイト:** https://studio.www-co-jp.com/site
 
 GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに作られた、ブラウザー上で動作するオンライン Web IDE です。  
 アカウント登録不要でブラウザからすぐ起動でき、GG API 補完・構文チェック & Deep Lint・Dry-Run シミュレータ・ARM パッチ生成・ローカル保存までを一画面で行えます。
@@ -9,7 +10,8 @@ GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに作られた、
 
 ## アクセス・動作環境
 
-- **利用リンク:** https://studio.www-co-jp.com/
+- **Web IDE:** https://studio.www-co-jp.com/
+- **紹介サイト:** https://studio.www-co-jp.com/site
 - **動作前提:** 本ツールは**オンライン利用を前提とした Web アプリ**です（Monaco Editor 等を CDN から読み込むため、起動時にインターネット接続が必要です）。
 - **クライアント完結処理:** 開いたスクリプトの構文解析・GG Deep Lint・Dry-Run 実行・ARM エンコード・ファイル保存はすべてブラウザー内で処理され、ソースコードが外部サーバーへ送信・保存されることはありません。
 - **対応環境:** モダンな Chromium 系・Firefox・Safari（PC / タブレット / スマートフォン）。対応ブラウザーからホーム画面や Dock に追加して起動することもできます。
@@ -82,8 +84,8 @@ GameGuardian 実機を起動せずに、ブラウザー上でロジックと API
 
 ## ファイル構成
 
-- [`index.html`](index.html) — GG Lua Studio IDE 本体
-- [`site.html`](site.html) — 紹介サイト
+- [`index.html`](index.html) — GG Lua Studio IDE 本体 (`https://studio.www-co-jp.com/`)
+- [`site.html`](site.html) — 紹介サイト (`https://studio.www-co-jp.com/site`)
 
 ---
 
