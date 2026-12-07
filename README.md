@@ -1,7 +1,9 @@
 # GG Lua Studio
 
-GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに設計された、ブラウザ単体で動作する Web IDE と紹介ページのリポジトリです。  
+GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに設計された、ブラウザー単体で動作する Web IDE と紹介ページのリポジトリです。  
 サーバーサイド処理を持たず、コードの編集・構文診断・ドライラン検証・ARM パッチ生成・ローカル保存までをブラウザー上で完結できます。
+
+**公開 URL:** https://studio.www-co-jp.com/
 
 ---
 
@@ -9,10 +11,10 @@ GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに設計された
 
 | ファイル | 内容 |
 | :--- | :--- |
-| [`index.html`](index.html) | **GG Lua Studio IDE 本体**（単一 HTML 構成・Monaco Editor / 各種 GG 開発ツール内蔵） |
+| [`index.html`](index.html) | **GG Lua Studio IDE 本体**（[https://studio.www-co-jp.com/](https://studio.www-co-jp.com/) で公開する単一 HTML IDE） |
 | [`site.html`](site.html) | **紹介サイト**（ライト/ダーク対応・レスポンシブ設計・4 言語切替対応） |
 
-> **Note:** GitHub Pages などで紹介サイトをルートページとして公開する場合は、`index.html`（IDE）と `site.html` のファイル名・リンク先（例: `Lua_editor.html`）を運用構成に合わせて調整してください。
+> **Note:** 紹介ページをルート (`index.html`) として運用する場合は、ファイル名およびページ内の遷移リンク（例: `index.html` ↔ `Lua_editor.html`）を公開構成に合わせて配置してください。
 
 ---
 
@@ -61,8 +63,12 @@ GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに設計された
 
 ---
 
-## 使い方 / ローカル起動
+## 利用方法
 
+### Web 版をそのまま使う
+登録不要で、公開ページ（https://studio.www-co-jp.com/ ）からそのまま起動できます。
+
+### ローカル環境で起動する
 本プロジェクトはビルド工程不要の静的 HTML で構成されています。
 
 ```sh
@@ -70,7 +76,7 @@ GameGuardian（GG）の Lua 5.3 スクリプト開発者向けに設計された
 python3 -m http.server 8080
 ```
 
-ブラウザーで `http://localhost:8080/site.html`（紹介ページ）または `http://localhost:8080/index.html`（IDE）を開いてください。
+ブラウザーで `http://localhost:8080/`（`index.html`）または `http://localhost:8080/site.html`（紹介ページ）を開いてください。
 
 > **要件:** IDE 本体の起動時は Monaco Editor を CDN (`cdnjs.cloudflare.com`) から読み込むためインターネット接続が必要です。紹介ページ (`site.html`) は Popover API 非対応ブラウザー向けにのみ条件付きで polyfill (`unpkg.com`) を読み込みます。
 
